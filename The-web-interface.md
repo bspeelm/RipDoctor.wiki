@@ -22,15 +22,15 @@ delete that file and start the server again to generate a new one.
 ## Reaching it from another machine
 
 By default it listens on `127.0.0.1:8080` — that machine only. To reach it from
-a laptop, set the address and port in the configuration file:
+a laptop, change the address in the configuration file:
 
 ```toml
 bind = "0.0.0.0"
-port = 8084
+port = 8080      # any free port
 ```
 
 or pass `--bind` and `--port` to try it once. Then open
-`http://<the machine>:8084`.
+`http://<the machine>:8080`.
 
 It asks for the login however it is bound. There is no TLS; put it behind a
 reverse proxy if it leaves your own network.

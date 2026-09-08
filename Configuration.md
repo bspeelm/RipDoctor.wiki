@@ -5,8 +5,9 @@ ripdoctor config
 ```
 
 prints every resolved setting as JSON, and `ripdoctor doctor` prints the path of
-the file they come from. It is TOML, and it does not exist until you create it.
-On Linux it is `~/.config/ripdoctor/config.toml`.
+the file they come from. It is TOML, and it does not exist until you
+create it: `~/.config/ripdoctor/config.toml`, or under `$XDG_CONFIG_HOME` if
+that is set.
 
 A partial file is fine. Anything you leave out keeps its default, and an
 unrecognised key is reported by `doctor` rather than refusing to load.
