@@ -41,6 +41,34 @@ Check the rate and depth match what the interface actually sends. A capture
 metered at the wrong rate measures the wrong frequency band, and every
 measurement after that is off.
 
+## Uploading
+
+**The upload stopped part-way.**
+What arrived is kept. Reopen the Upload tab, pick the same file again and press
+Upload; it continues from where it stopped. You have to choose the file a second
+time because a browser cannot re-read one across a page reload.
+
+**`that file has N channels and this is a stereo tool`.**
+A surround source. Downmix it to stereo before uploading; a six-channel track in
+a music library is a worse place to discover this.
+
+**`that file has no audio in it`.**
+ffmpeg found no audio stream — an image, a text file, or a download that did not
+finish.
+
+**`the encoded side would not decode`.**
+The source was damaged, or the transfer was. Nothing was placed. Try the file
+again, and play it locally first to check it is intact.
+
+**`<record> already has side a`.**
+That record was already ripped or uploaded. Discard the existing side first, or
+work on a new record.
+
+**The first pass fits badly after an upload.**
+Probably a gapless album — see
+[Uploading a file](Uploading-a-file#a-thing-worth-knowing-before-you-cut). The
+boundaries are still correctable by ear; there is just no silence to snap to.
+
 ## Finding the release
 
 **The search finds nothing.**

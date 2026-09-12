@@ -19,7 +19,7 @@ The five steps, in order. Each has a page:
 
 | Step | What happens |
 |---|---|
-| **[Rip](Ripping-a-side)** | Record side A, flip, record side B. |
+| **[Rip](Ripping-a-side)** | Record side A, flip, record side B. Or **[upload](Uploading-a-file)** a file you already have. |
 | **[First pass](First-pass)** | Pick the release; the tracklist is laid across the sides and the boundaries are fitted. |
 | **[Check](Checking-the-boundaries)** | Audition the boundaries that disagree with the catalogue, and move them. |
 | **[Cut](Cutting-tracks)** | Write the tracks into `review/`. |

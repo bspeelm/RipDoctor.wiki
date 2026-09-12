@@ -51,7 +51,9 @@ and `BEETSDIR` if beets keeps its configuration somewhere non-default.
 
 **The header**, left to right:
 
-- **Cut / Rip / Punch** — which panel is showing.
+- **Cut / Rip / Punch / Upload** — which panel is showing. Rip and Upload are
+  two ways to do one job, so they share a column and the record's name fields;
+  only Rip and Punch show the capture device and meter.
 - **The filter box and the record selector** — which record the whole page is
   about. Every record is in the list, archived ones marked as such; the filter
   box narrows it. The first entry, `— new album —`, is where you start a record

@@ -8,6 +8,7 @@
 
 **Doing a record**
 - [Ripping a side](Ripping-a-side)
+- [Uploading a file](Uploading-a-file)
 - [First pass](First-pass)
 - [Checking the boundaries](Checking-the-boundaries)
 - [Cutting tracks](Cutting-tracks)
