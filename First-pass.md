@@ -37,6 +37,34 @@ landed against where the catalogue expected it.
 
 Both documents are written: the record's spec and the plan the cutter reads.
 
+## When a side is refused
+
+A side is refused when its boundaries will not fit inside it. The message names
+the side, how long its tracks run against how much music the side holds, and
+where the last boundary would have landed.
+
+Two things cause it:
+
+- **The wrong release.** The durations belong to a different pressing. Pick
+  another result — the vinyl entry for the edition you own is usually the fix.
+- **A gap taken for the wrong boundary.** One boundary latches onto a gap some
+  way from where the catalogue put it, and every boundary after it inherits the
+  error. The report shows this: a large delta early on the side, with the ones
+  after it following it.
+
+A checkbox appears under the error: **place a side the gaps will not fit from
+the catalogue alone**. Tick it and pick the release again. Any side that cannot
+be fitted is then laid out from the catalogue instead — each track takes its
+printed duration from the start of the side, and the last one runs to the side's
+end. Sides that fitted normally are left exactly as they were.
+
+Those boundaries are arithmetic rather than measurements, so listen to that side
+before you cut it. Every boundary placed this way is marked `forced` in the
+report, and the status line names the sides it happened on.
+
+If the tracks will not fit even laid end to end, the side cannot hold them under
+any placement and the release is the wrong one.
+
 ## After it
 
 The track table fills in, with a **cat Δ** column: how far each boundary is from
@@ -70,4 +98,5 @@ lists candidate releases with their ids, usable entries first.
 ripdoctor fit <spec.json> <envelope> [<envelope> ...] -o <plan.json>
 ```
 
-places the boundaries from a spec and the measured envelopes, one per side.
+places the boundaries from a spec and the measured envelopes, one per side. Add
+`--force` to lay out from the catalogue any side the gaps will not fit.

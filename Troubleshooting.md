@@ -97,6 +97,14 @@ correctable by hand, and the deltas will stay large.
 Nudge with `←`/`→` and audition again. Increase `lead` and `tail` if every cut
 is tight in the same way.
 
+**The first pass says a side's tracks will not fit it.**
+Read the two numbers in the message. If the tracks run *longer* than the side
+holds, the release is the wrong pressing — pick another. If they run *shorter*
+and it still refuses, a boundary has latched onto the wrong gap and displaced
+the ones after it; tick **place a side the gaps will not fit from the catalogue
+alone** under the error and pick the release again. See
+[First pass](First-pass).
+
 ## Cutting
 
 **`BadPlan: ... end N is not after start M`.**
