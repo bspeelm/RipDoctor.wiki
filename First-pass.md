@@ -59,8 +59,14 @@ printed duration from the start of the side, and the last one runs to the side's
 end. Sides that fitted normally are left exactly as they were.
 
 Those boundaries are arithmetic rather than measurements, so listen to that side
-before you cut it. Every boundary placed this way is marked `forced` in the
-report, and the status line names the sides it happened on.
+before you cut it. Every boundary placed this way reads `FORCED` in the track
+table's delta column instead of a number, and the status line names the sides it
+happened on.
+
+The delta column cannot help you on a forced side: each track was handed exactly
+its catalogue duration, so its delta is zero whether the boundary is right or
+wrong. That is why the column shows the word rather than the number. Nudge or
+drag a forced boundary and the mark clears — it is yours from then on.
 
 If the tracks will not fit even laid end to end, the side cannot hold them under
 any placement and the release is the wrong one.
