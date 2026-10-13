@@ -33,6 +33,8 @@ The five steps, in order. Each has a page:
 - **[Punching a track](Punching-a-track)** — one track has a skip; re-record
   just that track and swap it in.
 - **[Cover art](Cover-art)** — fetching, uploading and embedding.
+- **[Pre-cut album import](Pre-cut-album-import)** — an album bought already
+  split into tracks, tagged and filed the same way a rip is.
 
 ## Reference
 

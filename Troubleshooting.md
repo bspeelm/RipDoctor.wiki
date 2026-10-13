@@ -69,6 +69,27 @@ Probably a gapless album — see
 [Uploading a file](Uploading-a-file#a-thing-worth-knowing-before-you-cut). The
 boundaries are still correctable by ear; there is just no silence to snap to.
 
+## Pre-cut album import
+
+**"beets offered no single release."**
+The tags in the download are not enough to tell two editions apart, so beets
+listed them instead of choosing. Nothing was imported. Correct the tags and
+upload again, or import that album with beets directly and pick from the list
+yourself.
+
+**"that file is not a zip" / "that zip holds no audio."**
+The tab takes the zip a download arrives as. If you unzipped it already, zip
+the folder back up, or import it with beets directly.
+
+**"two files in that zip are both called ..."**
+Folders inside the zip are ignored, so a two-disc download whose discs both
+start at track 01 collides. It is refused rather than losing one. Import that
+one with beets directly.
+
+**It says it needs beets.**
+The fallback tagger writes the tags it is given and has no matcher, so it
+cannot do this. See [Setting up beets](Setting-up-beets).
+
 ## Finding the release
 
 **The search finds nothing.**
