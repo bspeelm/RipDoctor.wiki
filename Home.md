@@ -26,6 +26,11 @@ The five steps, in order. Each has a page:
 | **[Import](Importing)** | Tag them and file them in the library. |
 | **[Archive](Archiving)** | Put the raw sides away once the tracks are confirmed. |
 
+## Doing a tape
+
+**[Tapes](Tapes)** — one uncut recording of songs from different albums, from upload to
+playlist and archive.
+
 ## When something needs redoing
 
 - **[Re-ripping a side](Re-ripping-a-side)** — one side came out badly, and the

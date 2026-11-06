@@ -17,6 +17,9 @@
 - [Cover art](Cover-art)
 - [Archiving](Archiving)
 
+**Doing a tape**
+- [Tapes](Tapes)
+
 **Redoing**
 - [Re-ripping a side](Re-ripping-a-side)
 - [Punching a track](Punching-a-track)
