@@ -1,16 +1,15 @@
-Archiving puts the raw sides away and clears the working files. It is the last
-step, and it is gated: the raw sides are not cleared until the record is
-provably in the library.
+Archiving puts the raw sides away and clears the working files. There is no button
+to press: it is the last step of an import, when every check passes. The raw sides
+are not cleared until the record is provably in the library.
 
-## The gate
+RipDoctor asks the importer where it filed the record rather than guessing the path,
+so this works whatever naming scheme beets is configured with. Another edition under
+the same name does not count. A side captured again is not archived until that capture
+has been cut and imported.
 
-**Archive rip** stays disabled until the tracks are confirmed filed. The
-pipeline strip at the top says what is missing. The dialog shows what will
-happen before you commit to it: which sides move where, how many tracks were
-found in the library, and how many were expected.
+## If it can't complete
 
-RipDoctor asks the importer where it filed the record rather than guessing the
-path, so this works whatever naming scheme beets is configured with.
+The import still stands, and the reason is shown. **Archive again** appears only then.
 
 ## What it does
 
@@ -20,16 +19,15 @@ path, so this works whatever naming scheme beets is configured with.
 3. Only then removes `raw/<slug>/`, the record's review directory and its
    analysis cache.
 
-**Nothing in `archive/` is ever deleted.** The raw sides are what make a
-re-split possible without playing the record again.
+The raw sides stay in `archive/`, because they are what make a re-split possible
+without playing the record again. The one thing that goes is an archived side a
+[re-rip](Re-ripping-a-side) replaces, and only once every new side has read back.
 
 ## After it
 
 The record stays in the selector, marked as archived. You can reopen it, re-cut
 it from the archived sides, [re-rip a side](Re-ripping-a-side) or
 [punch a track](Punching-a-track).
-
-The page returns to `— new album —`, ready for the next record.
 
 ## From the command line
 

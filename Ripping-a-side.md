@@ -24,12 +24,25 @@ Open the **Rip** panel.
 
 ## The meter
 
-Two bars: the full-band level, and the level in the 1–3 kHz band.
+While a capture runs there are two bars on one scale, from −100 dB to 0: the
+full-band level, and the level in the 1–3 kHz band. Each is divided into zones:
+
+| Full band | | 1–3 kHz | |
+|---|---|---|---|
+| below −68 | dead air / needle up | below −92 | dead air |
+| −68 to −60 | groove | −92 to −72 | silent groove |
+| −60 to −45 | quiet music | −72 to −58 | arm-up rumble |
+| −45 and up | music | −58 to −44 | quiet music |
+| | | −44 and up | music |
 
 The band bar is the one to watch while cueing. Arm-up handling rumble is loud
 full-band but nearly dead in 1–3 kHz; a silent groove is quiet in both; music is
-loud in both. Drop the needle when the band bar sits in the **groove** zone, not
-below it.
+loud in both. Drop the needle when the band bar sits in the **silent groove** zone,
+not below it.
+
+Beneath the bars is the 1–3 kHz level over the last 30 seconds, on the same scale and
+zones. A stretch with no readings is left empty. The bars go blank when the capture
+ends, or if the capture stops sending readings, rather than show an old level.
 
 **Listen** plays the input in your browser, about two seconds behind. It works
 whether or not a capture is running. The monitor slider changes only how loud it

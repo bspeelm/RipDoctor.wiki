@@ -101,6 +101,16 @@ ReplayGain. It exists so a record can be finished when beets is broken.
 You do not need to switch to `tagger` to import a record MusicBrainz has never
 heard of — see [Importing](Importing).
 
+## Re-ripped sides
+
+```toml
+keep_superseded = false
+```
+
+When a [re-ripped](Re-ripping-a-side) side is archived, the archived side it replaces is
+deleted once the new one reads back. Set this to `true` to keep the old one under
+`archive/<slug>/_superseded/` instead.
+
 ## Measurement cache
 
 ```toml

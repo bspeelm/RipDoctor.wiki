@@ -60,15 +60,25 @@ button, or edit the list, to go on.
 
 The list's lengths, in order, decide which silences are song boundaries. A song is flagged
 when its length disagrees with the list, or when it has a silence inside it. Nothing is ever
-reordered. Flagged songs show **Check** in the table, and **Next doubt** goes through them.
+reordered. Flagged songs show **Check** in the table, and **Next doubt** or `N` goes through
+them. Song names and doubts are drawn on the waveform where they fit. Press `A` to hear a
+boundary, with a tick on it.
 
 For each one, listen, then do one of these:
 
 | Do this | Key | What it means |
 |---|---|---|
-| Drag a marker, or use − and + | `,` `.` | Those edges are yours now, and nothing will move them. |
-| Accept | `A` | The found edges are right, and they stay found. |
-| Skip | `S` | Leave this song out. It is named wherever the tape is reported. |
+| Drag a marker, or choose one and use − and + | `,` `.` | Those edges are yours now, and nothing will move them. |
+| Accept | `↵` | The found edges are right, and they stay found. |
+| Skip | `X` | Leave this song out. It is named wherever the tape is reported. |
+
+Pressing the waveform away from a marker selects that song and chooses no marker. To choose
+one, press it, press **Start** or **End**, or press `E`, which swaps between them. Only then do
+`,` `.` and − + move it. These keys are shared with records, except that `S` splits a track on
+a record and does nothing here. All of them are listed in
+[The web interface](The-web-interface#keyboard).
+
+Accept and Skip are refused on a song that has moved since the page last saw it.
 
 Moving a boundary moves that song and no other. Pull a song's end earlier and the audio
 after it belongs to neither song, which is right for a gap. A move past the song beside it
@@ -106,7 +116,7 @@ A song your library already has says **In your library**. It needs no cut, and F
 the playlist at your copy. If that copy is gone by File, the song goes back to choosing an
 album, and needs its boundaries and a cut like any other: send the audio if the tape never had
 any, and the songs already in the library stay where they are. If the whole library is off its
-mount, the songs stay as they were, and File says so. A copy that only agrees on title, artist
+mount, nothing is filed, the songs stay as they were, and File says so. A copy that only agrees on title, artist
 and length might be a live take of the same length, so it says **Your copy?**. Listen to it,
 then use it, which needs no cut either, or choose a release.
 
@@ -116,9 +126,10 @@ If a song is only on another version of an album you have, its row says so and p
 in terms of your folders: add it to that album, or, if there is one, file it as a single.
 
 Adding it files it as its own album entry, with its own cover file, and your tracks don't
-change. Each later song from that version adds another entry, because joining an entry would
-have beets rematch the other version's tracks too. In a library browser this can show as
-several albums of one name. The row says which folder to expect where your beets `paths` promise
+change. A later song from that version joins that entry and takes its art, and the only change
+to the songs already on it is their album gain. If your beets `paths` give each entry a folder
+of its own, it goes beside as its own entry instead, and if it won't join, the song stays filed
+and says so. In a library browser this can show as two albums of one name. The row says which folder to expect where your beets `paths` promise
 it, which takes folders of just `$albumartist` and `$album`, and the same album title. With
 anything else in them, or a release by Various Artists, it says only that it goes beside the
 album or in with it.
@@ -146,9 +157,13 @@ there may need to make it public.
 
 ## Archive
 
-Archive takes the uncut file to `archive/_tape-<id>/` and reads it back. It is refused until
-every song not skipped is proved to be in the library. The uncut file and the cuts are then
+There is no button to press: archiving is the last step of File and Playlist, when every check
+passes. It takes the uncut file to `archive/_tape-<id>/` and reads it back. It does not happen
+until every song not skipped is proved to be in the library. The uncut file and the cuts are then
 cleared here. An archived tape stays as it is, and its playlist is still kept up to date.
+
+If it can't complete, the filing still stands, the reason is shown, and **Archive again** appears
+only then.
 
 ## Changing your mind
 

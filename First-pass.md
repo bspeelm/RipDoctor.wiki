@@ -1,12 +1,14 @@
 The first pass looks up the release, splits its tracklist across the sides you
 recorded, and places every boundary against the measured gaps.
 
-Do it once both sides are ripped. It replaces the plan for the **whole record**,
-not the side you happen to be looking at.
+Do it once both sides are ripped. It works on the **whole record**, not the side you
+happen to be looking at. Any edit still on its way is saved first, and a boundary you
+set or checked stays where it is.
 
 ## Running it
 
-Press **First pass**. Artist and album are filled from the record; correct them
+Press **First pass**, which reads **Run again** once there are tracks. Artist and
+album are filled from the record; correct them
 if the search needs it, then **Search MusicBrainz**.
 
 ## Choosing a release
@@ -33,7 +35,12 @@ track after it. Each boundary is then placed at the measured gap nearest where
 the catalogue says it should fall.
 
 The report it prints afterwards is per side, and shows where each boundary
-landed against where the catalogue expected it.
+landed against where the catalogue expected it, and which boundaries it left where
+they were.
+
+A track with no gap near a boundary is placed from the catalogue's length, and reads
+`Placed by length`. So does the track after it. Worth a listen, but Cut does not wait
+on them.
 
 Both documents are written: the record's spec and the plan the cutter reads.
 
@@ -58,24 +65,40 @@ be fitted is then laid out from the catalogue instead — each track takes its
 printed duration from the start of the side, and the last one runs to the side's
 end. Sides that fitted normally are left exactly as they were.
 
-Those boundaries are arithmetic rather than measurements, so listen to that side
-before you cut it. Every boundary placed this way reads `FORCED` in the track
-table's delta column instead of a number, and the status line names the sides it
-happened on.
+Those boundaries are arithmetic rather than measurements, so Cut waits until you
+have heard them. Each reads `From catalogue · check` in the **Boundary** column, the
+Check step counts them, and the status line names the sides it happened on.
 
-The delta column cannot help you on a forced side: each track was handed exactly
-its catalogue duration, so its delta is zero whether the boundary is right or
-wrong. That is why the column shows the word rather than the number. Nudge or
-drag a forced boundary and the mark clears — it is yours from then on.
+The **Cat Δ** column shows `—` on those tracks: each was handed exactly its catalogue
+duration, so its delta would be zero whether the boundary is right or wrong.
+
+Listen, then press **Checked** if it is right, or move the boundary. Either ends the
+doubt, and it is yours from then on.
 
 If the tracks will not fit even laid end to end, the side cannot hold them under
 any placement and the release is the wrong one.
 
+## Running it again
+
+Boundaries you set or checked are held, matched by side and number, and the rest are
+fitted around them. A found end stops at a start you set. The report says what it left
+alone.
+
+A track you settled that the new release has no place for refuses the pass, by name.
+Remove the track, or start over.
+
+**To start over on the same audio**, tick `also replace the boundaries I set`. It is
+unticked each time and says how many tracks it covers. It is the only way a fit goes
+over what you set.
+
+On a side [captured again](Re-ripping-a-side), a time you settled on the old capture
+is not held, and the report names it.
+
 ## After it
 
-The track table fills in, with a **cat Δ** column: how far each boundary is from
-the catalogue's duration for that track. That column is where you look next —
-see [Checking the boundaries](Checking-the-boundaries).
+The track table fills in, with a **Cat Δ** column: how far each track's length is from
+the catalogue's duration for it. Look there and at the **Boundary** column next — see
+[Checking the boundaries](Checking-the-boundaries).
 
 ## Naming
 
@@ -85,9 +108,9 @@ it there rather than in the import dialog.
 
 ## Without the catalogue
 
-You can skip the first pass entirely and place tracks by hand: **Add track** in
-the side panel, then drag the markers. The tracks need numbers and titles before
-an import means anything, which you can type into the track table.
+You can skip the first pass entirely and place tracks by hand: **Add track** above
+the table, then drag the markers. The tracks need numbers and titles before an import
+means anything. Press a row to type them.
 
 A record MusicBrainz does not have can still be imported — see
 [Importing](Importing).

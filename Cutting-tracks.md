@@ -1,7 +1,8 @@
 **Cut tracks** writes one FLAC per track into the record's review directory.
 
-If there are unsaved changes it saves them first, so what gets cut is what you
-can see. The status line says how many tracks were written.
+It saves anything still on its way first, so what gets cut is what you can see.
+The status line says how many tracks were written. A cut older than the plan shows
+as `Changed` on the rail.
 
 Cutting clears anything already in the review directory, so re-cutting after a
 retitle leaves no old files behind.
@@ -16,8 +17,18 @@ refused when a track would:
 - share a number with another track
 - run past the end of the side
 
-The error names the track and the reason. Fix it in the track table and cut
-again.
+It also waits on two things, and names each track:
+
+- A track reading `From catalogue · check`. Listen to it and press **Checked**, or
+  move its boundary. A track reading `Placed by length` does not hold it up.
+- A track reading `From an earlier capture`. See
+  [Re-ripping a side](Re-ripping-a-side).
+
+A refused cut leaves the last cut where it is. Tick clips are never refused, because
+they are how a doubt gets heard.
+
+`ripdoctor split` on the command line takes a plan by path and has no **Checked** to
+offer, so these two do not stop it.
 
 ## Padding
 
@@ -27,7 +38,7 @@ This is what stops a cut landing on the first instant of sound.
 
 ## Checking the result
 
-**Finished tracks** in the side panel lists what is actually in `review/`, read
+**Finished tracks** in the album panel lists what is actually in `review/`, read
 back from disk. The console below shows the raw output from the tools. If those
 two disagree, believe the file list.
 

@@ -150,6 +150,18 @@ Its database still counts files that were deleted outside it. The dialog offers
 **Clear the stale rows**, which removes database rows only, never files, and
 refuses unless every file is confirmed absent.
 
+**`the library at ... has nothing in it and beets holds N rows there`.**
+The library is probably off its mount. Nothing was filed. Put that right and import
+again.
+
+**`the library holds another edition of ..., and merging would rename, renumber and
+retag it`.**
+Merge refused before anything ran. Choose **Keep both**.
+
+**A replace is refused and names nothing exact, or two releases.**
+Nothing was touched. Replace removes only the exact album or release. Pin a release id
+to say which you mean. See [Importing](Importing#the-album-is-already-in-the-library).
+
 **The record was imported but has no cover art.**
 Check `ripdoctor doctor` — `fetchart` and `embedart` are probably not loaded.
 Meanwhile the panel after the import will fetch or accept one; see
@@ -172,10 +184,10 @@ read.
 
 ## Archiving
 
-**Archive rip stays disabled.**
-The record is not confirmed in the library yet. Hover the pipeline strip; it
-says what is missing. RipDoctor asks the importer where it filed the record, so
-this reflects what beets actually did.
+**The import finished and the record was not archived.**
+The import stands. The reason is shown, and **Archive again** appears. RipDoctor asks
+the importer where it filed the record, so this reflects what beets actually did. After
+a re-rip it waits until the new capture has been cut and imported.
 
 **A side will not archive.**
 It did not verify. The console says which. A truncated capture is re-encoded
@@ -188,7 +200,12 @@ Punching fits against a saved cut. Cut and import the record first.
 
 **Align from archive is not there.**
 It appears only when the record has a side in `raw/` and an archived copy as
-well — that is, mid-re-rip.
+well, with the plan still on the archived capture. Moving or checking a boundary on the
+side ends it. A first pass, **Checked** after listening and moving a boundary all
+remain.
+
+**Cut tracks is off, and the rail names tracks from an earlier capture.**
+The side was captured again. See [Re-ripping a side](Re-ripping-a-side).
 
 **Alignment cannot find the match.**
 Usually a capture that starts inside the music, or a very different take. Fit
@@ -196,11 +213,9 @@ the side with a [first pass](First-pass) instead.
 
 ## Where things went
 
-Nothing is deleted where it can be avoided:
-
 | What | Where it goes |
 |---|---|
-| a side replaced by a re-rip | `archive/<slug>/_superseded/` |
+| a side replaced by a re-rip | deleted once the new one reads back, or `archive/<slug>/_superseded/` with `keep_superseded` |
 | a library file replaced by a punch | `archive/<album>/_punched/` |
 | the punch capture itself | `archive/<album>/_punched/` |
 | raw sides after archiving | `archive/<slug>/`, kept indefinitely |

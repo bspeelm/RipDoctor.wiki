@@ -31,9 +31,12 @@ you read.
 
 ## If it is already in the library
 
-Pick what should happen before you import: replace what is there, keep both,
-skip it, or merge them. This is the same choice the [Importing](Importing)
-dialog offers.
+Pick what should happen before you import. Keep both is the default, and Replace
+needs a tick. You can replace what is there, keep both,
+skip it, or merge them. Replace and Merge work by the rules and limits in
+[Importing](Importing#the-album-is-already-in-the-library), and a library off its mount
+files nothing. Replace goes by this release's id. Finding none of that release in the
+library simply files the album.
 
 ## When beets will not settle
 

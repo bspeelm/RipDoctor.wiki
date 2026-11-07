@@ -51,29 +51,31 @@ and `BEETSDIR` if beets keeps its configuration somewhere non-default.
 
 **The header**, left to right:
 
-- **Cut / Rip / Punch / Upload** — which panel is showing. Rip and Upload are
-  two ways to do one job, so they share a column and the record's name fields;
-  only Rip and Punch show the capture device and meter.
+- **Cut / Rip / Punch / Upload / Pre-cut / Tapes** — which page is showing. Rip and
+  Upload are two ways to do one job, so they share a column and the record's name
+  fields; only Rip and Punch show the capture device and meter.
 - **The filter box and the record selector** — which record the whole page is
   about. Every record is in the list, archived ones marked as such; the filter
   box narrows it. The first entry, `— new album —`, is where you start a record
   that does not exist yet. This is the only control that answers "which record",
   and every panel follows it.
-- **The side tabs** — one per side the record has. A side still recording is
-  marked and cannot be opened.
-- **The action buttons** — First pass, Revert, Save, Cut tracks, Import, Archive
-  rip. `Align from archive` appears only when it applies (see
-  [Re-ripping a side](Re-ripping-a-side)).
+**The rail** on the left of Cut is the pipeline: Rip, First pass, Check, Cut tracks,
+Import, Archive. Each step shows its state and only its own buttons, and the blue
+button is the next thing to press. A step that has to wait says what it is waiting
+on. `Align from archive` appears only when it applies (see
+[Re-ripping a side](Re-ripping-a-side)). On a phone the rail is one line at the top:
+press it to see every step.
 
-**The strip above the header** is the pipeline: rip › first pass › cut › import
-› archive. Finished steps are ticked, and the next one is highlighted. Hover a
-step that is not done and it says what is missing.
+**The top of the page** names the record, has one tab per side, and says whether your
+edits are saved. A side still recording is marked and cannot be opened. Edits save by
+themselves; see
+[Checking the boundaries](Checking-the-boundaries#edits-save-by-themselves).
 
-**The waveform** fills the middle in Cut mode. In Rip and Punch it is replaced
-by the capture controls.
+**The waveform** stays in view while the rest scrolls, with the toolbar beneath it.
+Each toolbar button names its key.
 
-**Below** are the track table, the album panel (artist, album, year, cover art)
-and the side panel.
+**Below** are the track table, then the album panel: artist, album, year, cover art
+and the finished tracks.
 
 **The console** at the bottom holds raw output from the tools. It is worth
 opening when something fails.
@@ -85,12 +87,19 @@ Press `?` for this list in the interface.
 | Key | Does |
 |---|---|
 | `space` | play or pause from the playhead, or 3 s before the selected marker |
-| `A` | audition the selected marker — plays across it with a 1400 Hz tick landing on it |
-| `←` `→` | nudge the selected marker 0.05 s; hold `shift` for 0.5 s |
-| `S` | split the track under the playhead |
-| `F` or `0` | zoom to the whole side |
-| `Z` | zoom to the selected track |
+| `A` | hear the selected boundary — plays across it with a 1400 Hz tick landing on it |
+| `↵` | on a record, Checked: the boundary is right where it is. On a tape, Accept |
+| `E` | choose the start or end marker to move, then swap it |
+| `←` `→`, `,` `.` | move the chosen marker 0.05 s; hold `shift` for 0.5 s. Selecting a track chooses nothing |
+| `J` `K` | the next track or song, and the one before |
+| `N` | the next doubt, on either side of a record; hold `shift` for the one before |
+| `S` | on a record, split the track under the playhead. It does nothing on a tape |
+| `X` | on a tape, skip the song. It does nothing on a record |
+| `F` or `0` | zoom to the whole side or tape |
+| `Z` | zoom to the selected track; on a tape, the song and the whole tape in turn |
 | `esc` | stop playback |
+
+A key does nothing while you are typing in a field or a dialog is open.
 
 With the mouse: click sets the playhead (and seeks there if audio is playing),
 dragging a marker moves it, dragging the background pans, the wheel zooms about

@@ -18,7 +18,7 @@ tagged albums.
   review/_clips-<slug>/    tick clips built for listening to
   archive/<slug>/          raw sides, kept
     side-a.flac
-    _superseded/           sides replaced by a re-rip
+    _superseded/           sides replaced by a re-rip, with keep_superseded on
     _punched/              library files and captures a punch replaced
 ```
 
@@ -27,7 +27,7 @@ It is shown under the names in the Rip panel before you start.
 
 ## The two documents
 
-Every record has both, written together whenever you save.
+Every record has both, written together whenever an edit saves.
 
 **`<slug>.spec.json`** is what the record is: artist, album, date, the release
 id it was fitted against, the tracklist with catalogue durations, and the
