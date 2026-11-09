@@ -42,8 +42,12 @@ This is what stops a cut landing on the first instant of sound.
 back from disk. The console below shows the raw output from the tools. If those
 two disagree, believe the file list.
 
-Any track that would not decode after being written is named. That is worth
-acting on before importing.
+Any track that would not decode after being written is named.
+
+A cut that does not finish, whether a tool failed, a track would not decode or the
+server stopped part way, shows **Failed** on the rail with the reason. Import waits,
+and refuses, until a cut finishes, so files a failed cut left in `review/` are never
+imported. Cut again to clear it.
 
 ## From the command line
 
