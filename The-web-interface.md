@@ -49,6 +49,12 @@ and `BEETSDIR` if beets keeps its configuration somewhere non-default.
 
 ## The layout
 
+![A record's Cut page. The pipeline rail on the left, with Check waiting on one
+track. A side's waveform in blue, the same side in 1–3 kHz in orange below it with
+the gap threshold as a dashed line, and each track's start and end as numbered
+markers. Below, the side's tracks: two Checked by ear, one From catalogue · check,
+and one Fitted to gap.](images/cut_panel.png)
+
 **The header**, left to right:
 
 - **Cut / Rip / Punch / Upload / Pre-cut / Tapes** — which page is showing. Rip and

@@ -24,6 +24,11 @@ Open the **Rip** panel.
 
 ## The meter
 
+![The Rip page while a side is recording. The device, rate and depth above; the
+elapsed time; the full-band and 1–3 kHz bars on one scale with their zones; and the
+1–3 kHz level over the last 30 seconds, with a gap between two tracks showing as a
+drop.](images/rip_panel.png)
+
 While a capture runs there are two bars on one scale, from −100 dB to 0: the
 full-band level, and the level in the 1–3 kHz band. Each is divided into zones:
 

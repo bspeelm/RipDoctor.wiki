@@ -11,6 +11,12 @@ A tape is not a record. It has its own picker, and never appears among your reco
 
 ## The page
 
+![The Tapes page for a tape of seven songs. The rail on the left, with one
+boundary to check and three albums to choose. The whole tape's waveform with each
+song's start and end marked. Below, the songs: six Accepted and one to Check, and
+in the Release column Matched, From your list, 2 to choose and No
+match.](images/tapes_panel.png)
+
 Open the **Tapes** tab, then **New tape** and give it a name.
 
 - The **rail** on the left lists the steps in order: Recording, Song list, Boundaries,

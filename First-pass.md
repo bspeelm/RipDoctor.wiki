@@ -13,6 +13,11 @@ if the search needs it, then **Search MusicBrainz**.
 
 ## Choosing a release
 
+![The First pass dialog on a record that already has tracks. It says the fit
+keeps the boundaries you set or checked, offers to replace them on two tracks, and
+lists four releases from the search, one of them with no
+durations.](images/first_pass.png)
+
 Each result shows the title, date, country, format, track count and total
 length. Two things decide which one to take:
 

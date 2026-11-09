@@ -3,6 +3,10 @@ computes ReplayGain and moves them out of `review/` into the library.
 
 ## The dialog
 
+![The Import dialog open over a record's Cut page. The release id, the artist and
+album to search with, and four results: three with durations and one marked NO
+DURATIONS.](images/import_dialog.png)
+
 **Release id** is the release the import matches against. It is filled from the
 first pass. You can paste a different one, or search below and pick one.
 
