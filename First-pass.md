@@ -55,7 +55,7 @@ A side is refused when its boundaries will not fit inside it. The message names
 the side, how long its tracks run against how much music the side holds, and
 where the last boundary would have landed.
 
-Two things cause it:
+Three things cause it:
 
 - **The wrong release.** The durations belong to a different pressing. Pick
   another result — the vinyl entry for the edition you own is usually the fix.
@@ -63,6 +63,9 @@ Two things cause it:
   way from where the catalogue put it, and every boundary after it inherits the
   error. The report shows this: a large delta early on the side, with the ones
   after it following it.
+- **A recording that does not have every track.** An edition without the closing
+  track, or a capture that stopped early. See
+  [Leaving a track out](#leaving-a-track-out) below.
 
 A checkbox appears under the error: **place a side the gaps will not fit from
 the catalogue alone**. Tick it and pick the release again. Any side that cannot
@@ -81,7 +84,29 @@ Listen, then press **Checked** if it is right, or move the boundary. Either ends
 doubt, and it is yours from then on.
 
 If the tracks will not fit even laid end to end, the side cannot hold them under
-any placement and the release is the wrong one.
+any placement, and the message says that placing from the catalogue was tried.
+Either the release is the wrong one, or the recording is missing a track.
+
+## Leaving a track out
+
+Under the error there is a closed line: **leave out tracks this recording does
+not have**. It appears only after a refusal, and lists the tracks of the release
+that was refused.
+
+Tick the tracks the recording is missing. The button under the list names them —
+`Fit without 14. Closing Song` — so read it before pressing it. The rest are fitted
+as usual and keep the numbers the release gives them: a record missing its sixth
+track still has a seventh.
+
+The report begins with what was left out. A tick belongs to the release it was
+made on, so picking another release starts with none.
+
+The choice is not saved. Running the first pass again on that record refuses
+again, and you tick the track again.
+
+At import, keep the same release. The cut files are tagged with the plan's titles
+and numbers before the match, so each is filed as the track it is and the
+release's missing track stays missing.
 
 ## Running it again
 
